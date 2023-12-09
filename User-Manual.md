@@ -5,7 +5,7 @@ Here you will find informations about how to create and configure tasks within t
 For Information on how to work with the VIBE Editor for interactive music notation, please visit the [VIBE User Manual](https://github.com/mnowakow/VIBE/wiki/User-Manual).
 
 # General Information
-The module only creates one task per assignment. To create multiple tasks in one assignment, please use the [H5P Music Notation Question Set]().
+The module only creates one task per assignment. To create multiple tasks in one assignment, please use the [H5P Music Notation Question Set](https://github.com/H5P-MusicNotation/H5P-MusicNotation-QuestionSet).
 
 # Creating a H5P Music Notation Task
 
