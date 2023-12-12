@@ -10,7 +10,6 @@ The module only creates one task per assignment. To create multiple tasks in one
 # Creating a H5P Music Notation Task
 
 ![image](https://github.com/H5P-MusicNotation/H5P-MusicNotation/assets/23347162/75c87eab-1652-49c0-a02e-8f26345f0d46)
-<img src="https://github.com/H5P-MusicNotation/H5P-MusicNotation/assets/23347162/75c87eab-1652-49c0-a02e-8f26345f0d46/>
 
 ## Title
 Enter the title of your task.
